@@ -2,7 +2,7 @@
  {
   "id": "17ttbum45we",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Brudden",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [],
   "due": 1796022000000,
   "url": "https://app.clickup.com/t/17ttbum45we"
@@ -10,14 +10,14 @@
  {
   "id": "17ttbum45wd",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Perboni",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [],
   "url": "https://app.clickup.com/t/17ttbum45wd"
  },
  {
   "id": "17ttbum45w6",
   "name": "Sanitização e Exclusão de Backups Obsoletos - LEOGAP",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [],
   "due": 1796022000000,
   "url": "https://app.clickup.com/t/17ttbum45w6"
@@ -25,7 +25,7 @@
  {
   "id": "17ttbum45w5",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Municio de Jaguarao",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [],
   "due": 1796022000000,
   "url": "https://app.clickup.com/t/17ttbum45w5"
@@ -33,7 +33,7 @@
  {
   "id": "17ttbum45w4",
   "name": "Sanitização e Exclusão de Backups Obsoletos - OAB",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [],
   "due": 1796022000000,
   "url": "https://app.clickup.com/t/17ttbum45w4"
@@ -41,28 +41,30 @@
  {
   "id": "17ttbum45vz",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Pinus Brasil",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [],
   "url": "https://app.clickup.com/t/17ttbum45vz"
  },
  {
   "id": "17ttbum45vt",
   "name": "Sanitização e Exclusão  - EMBRATEL (TELMEX)",
-  "status": "aberto",
+  "status": "em andamento",
   "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum45vt"
+  "url": "https://app.clickup.com/t/17ttbum45vt",
+  "due": 1796972400000
  },
  {
   "id": "17ttbum39eh",
   "name": "Migração SAT",
-  "status": "aberto",
+  "status": "em andamento",
   "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum39eh"
+  "url": "https://app.clickup.com/t/17ttbum39eh",
+  "due": 1814338800000
  },
  {
   "id": "17ttbum39eg",
   "name": "Migração Magazine Luiza",
-  "status": "bloqueada",
+  "status": "em andamento",
   "assignees": [],
   "due": 1798614000000,
   "url": "https://app.clickup.com/t/17ttbum39eg"
@@ -90,7 +92,7 @@
   "assignees": [
    "Wagner Bento Felix"
   ],
-  "due": 1795762800000,
+  "due": 1814338800000,
   "url": "https://app.clickup.com/t/17ttbum340b"
  },
  {
@@ -100,7 +102,7 @@
   "assignees": [
    "Wagner Bento Felix"
   ],
-  "due": 1795762800000,
+  "due": 1798700400000,
   "url": "https://app.clickup.com/t/17ttbum3409"
  },
  {
@@ -164,7 +166,7 @@
   "name": "Sanitização da Plataforma Cloud 2.0 - BMC-Hyundai",
   "status": "em andamento",
   "assignees": [],
-  "due": 1795071600000,
+  "due": 1796194800000,
   "url": "https://app.clickup.com/t/17ttbum0kkz"
  },
  {
@@ -380,7 +382,7 @@
  {
   "id": "86aj73tvf",
   "name": "Controle sendo o mesmo core do CC (projetos.binario.cloud)",
-  "status": "em andamento",
+  "status": "bloqueada",
   "assignees": [
    "Wagner Bento Felix"
   ],
