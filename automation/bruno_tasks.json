@@ -1,5 +1,15 @@
 [
  {
+  "id": "17ttbum677u",
+  "name": "Apresentar proposta do processo de atualização do Ceph, OpenStack e redes (UnderCloud)",
+  "status": "aberto",
+  "assignees": [
+   "Bruno Queiroz"
+  ],
+  "due": 1796972400000,
+  "url": "https://app.clickup.com/t/17ttbum677u"
+ },
+ {
   "id": "17ttbum4qca",
   "name": "Reduzir o ambiente da Cannect",
   "status": "aberto",
