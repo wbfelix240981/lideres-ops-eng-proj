@@ -155,17 +155,6 @@
   "url": "https://app.clickup.com/t/86aexj1mp"
  },
  {
-  "id": "86aex55hj",
-  "name": "Pre-Requisito e Cenários para Construção de POC",
-  "status": "fechado",
-  "assignees": [
-   "Rodney Botelho"
-  ],
-  "due": 1769756400000,
-  "url": "https://app.clickup.com/t/86aex55hj",
-  "doneAt": 1781125666907
- },
- {
   "id": "86aex18fe",
   "name": "Marcar visita Odata (DC)",
   "status": "fechado",
@@ -253,17 +242,6 @@
   "doneAt": 1782411784650
  },
  {
-  "id": "86ae58pm6",
-  "name": "Template de Levantamento Técnico (assessment)",
-  "status": "fechado",
-  "assignees": [
-   "Rodney Botelho"
-  ],
-  "due": 1769151600000,
-  "url": "https://app.clickup.com/t/86ae58pm6",
-  "doneAt": 1781125666907
- },
- {
   "id": "86ae58ma1",
   "name": "Checklist padrão das informações técnicas necessárias para elaboração de propostas.",
   "status": "fechado",
@@ -273,38 +251,5 @@
   "due": 1769151600000,
   "url": "https://app.clickup.com/t/86ae58ma1",
   "doneAt": 1782411965581
- },
- {
-  "id": "86ae55bjr",
-  "name": "Cronograma de trabalho presencial (time)",
-  "status": "fechado",
-  "assignees": [
-   "Rodney Botelho"
-  ],
-  "due": 1767942000000,
-  "url": "https://app.clickup.com/t/86ae55bjr",
-  "doneAt": 1781125666907
- },
- {
-  "id": "86ae55bbd",
-  "name": "Refazer visão clickup",
-  "status": "fechado",
-  "assignees": [
-   "Rodney Botelho"
-  ],
-  "due": 1767337200000,
-  "url": "https://app.clickup.com/t/86ae55bbd",
-  "doneAt": 1781125666907
- },
- {
-  "id": "86ae55ar2",
-  "name": "Plano de 100dias",
-  "status": "fechado",
-  "assignees": [
-   "Rodney Botelho"
-  ],
-  "due": 1768028400000,
-  "url": "https://app.clickup.com/t/86ae55ar2",
-  "doneAt": 1781125666907
  }
 ]

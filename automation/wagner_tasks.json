@@ -462,26 +462,6 @@
   "doneAt": 1784128079225
  },
  {
-  "id": "86ahf5dby",
-  "name": "Fechar projeto DISMAC",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahf5dby",
-  "doneAt": 1781125683729
- },
- {
-  "id": "86ahf5dbn",
-  "name": "Alinhar apresentação com o Bruno... pois será amanhã a apresentação.",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahf5dbn",
-  "doneAt": 1781125683729
- },
- {
   "id": "86ahf5dba",
   "name": "Limpar 2.0",
   "status": "fechado",
@@ -520,16 +500,6 @@
   ],
   "url": "https://app.clickup.com/t/86ahd7jn3",
   "doneAt": 1782240066498
- },
- {
-  "id": "86ahd7hkq",
-  "name": "Dash unico com todas as visões de projetos internos",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahd7hkq",
-  "doneAt": 1781125683729
  },
  {
   "id": "86ahar8k5",

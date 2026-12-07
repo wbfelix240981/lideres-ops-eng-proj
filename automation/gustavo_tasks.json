@@ -1,23 +1,5 @@
 [
  {
-  "id": "86ahug2mx",
-  "name": "AI Command Center",
-  "status": "bloqueada",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/86ahug2mx"
- },
- {
-  "id": "86ajzm6gy",
-  "name": "AI Command Center V2",
-  "status": "bloqueada",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/86ajzm6gy"
- },
- {
   "id": "17ttbum4c9b",
   "name": "Levantar quem está no baremetal Oracle",
   "status": "em andamento",
@@ -135,6 +117,17 @@
   "url": "https://app.clickup.com/t/86ak2tamx"
  },
  {
+  "id": "86ak251ww",
+  "name": "Abrir vaga de Subs do Bruno Misao",
+  "status": "fechado",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "due": 1787036400000,
+  "url": "https://app.clickup.com/t/86ak251ww",
+  "doneAt": 1787142646035
+ },
+ {
   "id": "86ajzxpea",
   "name": "Definição de regras para utilização de imagem de clientes",
   "status": "planejamento",
@@ -145,6 +138,15 @@
   ],
   "due": 1790924400000,
   "url": "https://app.clickup.com/t/86ajzxpea"
+ },
+ {
+  "id": "86ajzm6gy",
+  "name": "AI Command Center V2",
+  "status": "bloqueada",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/86ajzm6gy"
  },
  {
   "id": "86ajr1pud",
@@ -167,74 +169,12 @@
   "url": "https://app.clickup.com/t/86ajr1pu9"
  },
  {
-  "id": "86aj74vnr",
-  "name": "Painel Grafa do CEPH... temos 3 CEPH.... os 3 vc precisa olhar",
-  "status": "concluído",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/86aj74vnr"
- },
- {
-  "id": "86aj3t2up",
-  "name": "Evacuação de Nodes 2.0 para liberar capcidade",
-  "status": "em andamento",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1781852400000,
-  "url": "https://app.clickup.com/t/86aj3t2up"
- },
- {
-  "id": "86ahb06bq",
-  "name": "Anti-virus Gimba",
-  "status": "planejamento",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1780038000000,
-  "url": "https://app.clickup.com/t/86ahb06bq"
- },
- {
-  "id": "86ah11e76",
-  "name": "Automação Op. Gimba",
-  "status": "em andamento",
-  "assignees": [
-   "Gustavo Camargo",
-   "Bruno Queiroz"
-  ],
-  "due": 1780038000000,
-  "url": "https://app.clickup.com/t/86ah11e76"
- },
- {
-  "id": "86ae2v1uc",
-  "name": "Gestão de Clientes",
-  "status": "em andamento",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1777618800000,
-  "url": "https://app.clickup.com/t/86ae2v1uc"
- },
- {
-  "id": "86ak251ww",
-  "name": "Abrir vaga de Subs do Bruno Misao",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1787036400000,
-  "url": "https://app.clickup.com/t/86ak251ww",
-  "doneAt": 1787142646035
- },
- {
   "id": "86ajr1pu2",
   "name": "validação Painel de monitoração",
   "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": null,
   "url": "https://app.clickup.com/t/86ajr1pu2",
   "doneAt": 1786540396522
  },
@@ -245,7 +185,6 @@
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": null,
   "url": "https://app.clickup.com/t/86ajdudvy",
   "doneAt": 1789477088020
  },
@@ -256,7 +195,6 @@
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": null,
   "url": "https://app.clickup.com/t/86aj76vkk",
   "doneAt": 1782911138990
  },
@@ -267,7 +205,6 @@
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": null,
   "url": "https://app.clickup.com/t/86aj76r7y",
   "doneAt": 1782911143219
  },
@@ -278,7 +215,6 @@
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": null,
   "url": "https://app.clickup.com/t/86aj74vqe",
   "doneAt": 1782911146309
  },
@@ -303,6 +239,15 @@
   "due": 1783062000000,
   "url": "https://app.clickup.com/t/86aj74vp7",
   "doneAt": 1786538792122
+ },
+ {
+  "id": "86aj74vnr",
+  "name": "Painel Grafa do CEPH... temos 3 CEPH.... os 3 vc precisa olhar",
+  "status": "concluído",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/86aj74vnr"
  },
  {
   "id": "86aj74vmu",
@@ -377,7 +322,6 @@
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": null,
   "url": "https://app.clickup.com/t/86aj3tdhf",
   "doneAt": 1784128948689
  },
@@ -393,15 +337,23 @@
   "doneAt": 1782927784450
  },
  {
-  "id": "86ahku596",
-  "name": "Atualização Veeam Licença Panama/BC",
-  "status": "fechado",
+  "id": "86aj3t2up",
+  "name": "Evacuação de Nodes 2.0 para liberar capcidade",
+  "status": "em andamento",
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": 1780210800000,
-  "url": "https://app.clickup.com/t/86ahku596",
-  "doneAt": 1781125649752
+  "due": 1781852400000,
+  "url": "https://app.clickup.com/t/86aj3t2up"
+ },
+ {
+  "id": "86ahug2mx",
+  "name": "AI Command Center",
+  "status": "bloqueada",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/86ahug2mx"
  },
  {
   "id": "86ahkkxzm",
@@ -415,48 +367,25 @@
   "doneAt": 1782933016280
  },
  {
-  "id": "86ahkkxt5",
-  "name": "OpenClaw Gimba",
-  "status": "fechado",
+  "id": "86ahb06bq",
+  "name": "Anti-virus Gimba",
+  "status": "planejamento",
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": 1779778800000,
-  "url": "https://app.clickup.com/t/86ahkkxt5",
-  "doneAt": 1781125649752
+  "due": 1780038000000,
+  "url": "https://app.clickup.com/t/86ahb06bq"
  },
  {
-  "id": "86ahkkxnb",
-  "name": "Caderno de Teste ClaudIA",
-  "status": "fechado",
+  "id": "86ah11e76",
+  "name": "Automação Op. Gimba",
+  "status": "em andamento",
   "assignees": [
-   "Gustavo Camargo"
+   "Gustavo Camargo",
+   "Bruno Queiroz"
   ],
-  "due": 1779433200000,
-  "url": "https://app.clickup.com/t/86ahkkxnb",
-  "doneAt": 1781125649752
- },
- {
-  "id": "86agwynhz",
-  "name": "Cases para Prévendas",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1776409200000,
-  "url": "https://app.clickup.com/t/86agwynhz",
-  "doneAt": 1781125649752
- },
- {
-  "id": "86agkud48",
-  "name": "Frigorifico BB revisar",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1775199600000,
-  "url": "https://app.clickup.com/t/86agkud48",
-  "doneAt": 1781125649752
+  "due": 1780038000000,
+  "url": "https://app.clickup.com/t/86ah11e76"
  },
  {
   "id": "86agea6c0",
@@ -481,59 +410,35 @@
   "doneAt": 1782912340731
  },
  {
-  "id": "86agd7b5p",
-  "name": "Evacuação Node 02",
+  "id": "86ae2v1uc",
+  "name": "Gestão de Clientes",
+  "status": "em andamento",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "due": 1777618800000,
+  "url": "https://app.clickup.com/t/86ae2v1uc"
+ },
+ {
+  "id": "86abpw0wv",
+  "name": "Levantamento de custo EVEO 2° Região",
   "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": 1775545200000,
-  "url": "https://app.clickup.com/t/86agd7b5p",
-  "doneAt": 1781125649752
+  "due": 1757919600000,
+  "url": "https://app.clickup.com/t/86abpw0wv",
+  "doneAt": 1789584484498
  },
  {
-  "id": "86ag8fxte",
-  "name": "Clientes com BKP e nuvem pública",
+  "id": "86abh3g55",
+  "name": "Renomear no Znuny  Lembrete de Pendente para GMUD (staus)",
   "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
-  "due": 1773990000000,
-  "url": "https://app.clickup.com/t/86ag8fxte",
-  "doneAt": 1781125649752
- },
- {
-  "id": "86afrfb70",
-  "name": "Desmobilização EVEO",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1775804400000,
-  "url": "https://app.clickup.com/t/86afrfb70",
-  "doneAt": 1781125649752
- },
- {
-  "id": "86ad94255",
-  "name": "Planejameno de atividades de validação de FW para clientes gerenciados de FW",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1766127600000,
-  "url": "https://app.clickup.com/t/86ad94255",
-  "doneAt": 1781125649752
- },
- {
-  "id": "86ab9zzmj",
-  "name": "Elaborar escopo de serviço Gerenciado para Iaas, Backup, FW, AntiVirus (Cloud 100% Full)",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo",
-   "Bruno Queiroz"
-  ],
-  "due": 1759215600000,
-  "url": "https://app.clickup.com/t/86ab9zzmj",
-  "doneAt": 1781125649752
+  "due": 1757660400000,
+  "url": "https://app.clickup.com/t/86abh3g55",
+  "doneAt": 1789584476707
  }
 ]

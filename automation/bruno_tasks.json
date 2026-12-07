@@ -411,16 +411,6 @@
   "doneAt": 1781721593529
  },
  {
-  "id": "86ahjxj29",
-  "name": "acesso para o Wagner",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "url": "https://app.clickup.com/t/86ahjxj29",
-  "doneAt": 1781125715437
- },
- {
   "id": "86ahjxj21",
   "name": "compra de passagem",
   "status": "fechado",
@@ -525,92 +515,6 @@
   "doneAt": 1784140506439
  },
  {
-  "id": "86ah1gx70",
-  "name": "Definir segunda região para Backup",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "url": "https://app.clickup.com/t/86ah1gx70",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aepywg4",
-  "name": "Ativação do BareMetal ORACLE Gimba na 3.0",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1777186800000,
-  "url": "https://app.clickup.com/t/86aepywg4",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aepyfef",
-  "name": "Desativar o ambiente SellBetti (DKNY + DentalUNI)",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "url": "https://app.clickup.com/t/86aepyfef",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86adxyvqr",
-  "name": "Planejamento férias 2026 para o time",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1767078000000,
-  "url": "https://app.clickup.com/t/86adxyvqr",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86adbxq5j",
-  "name": "Exclusão de ambientes antigos e Migrados",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1765782000000,
-  "url": "https://app.clickup.com/t/86adbxq5j",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86acppxar",
-  "name": "Licença - SQL Server e Oracle na Cloud",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1762498800000,
-  "url": "https://app.clickup.com/t/86acppxar",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86acpnu0e",
-  "name": "POC - Salsa",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1760684400000,
-  "url": "https://app.clickup.com/t/86acpnu0e",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86acbdgyk",
-  "name": "Problema de comunicação de rede Nós win3 e 5 2.0",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1759906800000,
-  "url": "https://app.clickup.com/t/86acbdgyk",
-  "doneAt": 1781125715437
- },
- {
   "id": "86ac6u9cp",
   "name": "Plano de documentação para Clientes Gerenciados",
   "status": "concluído",
@@ -619,95 +523,6 @@
   ],
   "due": 1761634800000,
   "url": "https://app.clickup.com/t/86ac6u9cp"
- },
- {
-  "id": "86ac1wy71",
-  "name": "Planilha de skill, para analise de performance",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758870000000,
-  "url": "https://app.clickup.com/t/86ac1wy71",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86ac0bhv8",
-  "name": "Nova divisão de equipes e responsabilidades",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758870000000,
-  "url": "https://app.clickup.com/t/86ac0bhv8",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86ac0bebz",
-  "name": "Novo modelo de Daily",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1761807600000,
-  "url": "https://app.clickup.com/t/86ac0bebz",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86abur8g3",
-  "name": "Alteração VLAN 1Team - VLAN 1220",
-  "status": "fechado",
-  "assignees": [
-   "Raphael Fogaça",
-   "Bruno Queiroz"
-  ],
-  "url": "https://app.clickup.com/t/86abur8g3",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86abnqrr1",
-  "name": "Revisão proposta backup da Igreja",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1759474800000,
-  "url": "https://app.clickup.com/t/86abnqrr1",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba9bnf",
-  "name": "Ajuste anual contrato PJ's",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1759993200000,
-  "url": "https://app.clickup.com/t/86aba9bnf",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba9bcz",
-  "name": "Ajuste anual contrato Higo",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758265200000,
-  "url": "https://app.clickup.com/t/86aba9bcz",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba9avp",
-  "name": "Ferias pendentes Ale",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz",
-   "Raphael Fogaça"
-  ],
-  "due": 1758524400000,
-  "url": "https://app.clickup.com/t/86aba9avp",
-  "doneAt": 1781125715437
  },
  {
   "id": "86aba9ak9",
@@ -731,17 +546,6 @@
   "url": "https://app.clickup.com/t/86aba8mgv"
  },
  {
-  "id": "86aba8mc7",
-  "name": "PO Projeto GIMBA",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1765782000000,
-  "url": "https://app.clickup.com/t/86aba8mc7",
-  "doneAt": 1781125715437
- },
- {
   "id": "86aba8k1z",
   "name": "Migração de Object Storage BCOS 2.0 para BCOS 3.0",
   "status": "fechado",
@@ -754,61 +558,6 @@
   "doneAt": 1782500494542
  },
  {
-  "id": "86aba8hd3",
-  "name": "Distribuição de atividades para o time (fator foco)",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758870000000,
-  "url": "https://app.clickup.com/t/86aba8hd3",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba87p2",
-  "name": "Levantamento ferramenta de CMDB para apresentar",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1760943600000,
-  "url": "https://app.clickup.com/t/86aba87p2",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba7ptp",
-  "name": "Assumir quais atividades do Fogaça (desafoga-lo)",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758265200000,
-  "url": "https://app.clickup.com/t/86aba7ptp",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba7pgw",
-  "name": "Suporte ao comercial com reunião de entendimento doBCOS",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758870000000,
-  "url": "https://app.clickup.com/t/86aba7pgw",
-  "doneAt": 1781125715437
- },
- {
-  "id": "86aba7p2u",
-  "name": "Backup com ou sem imutabilidade",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758870000000,
-  "url": "https://app.clickup.com/t/86aba7p2u",
-  "doneAt": 1781125715437
- },
- {
   "id": "86aba7nnn",
   "name": "Mapeamento e documentação do onboarding",
   "status": "planejamento",
@@ -817,16 +566,5 @@
   ],
   "due": 1759215600000,
   "url": "https://app.clickup.com/t/86aba7nnn"
- },
- {
-  "id": "86aba7n72",
-  "name": "Plano de 100 dias + escrito",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1758610800000,
-  "url": "https://app.clickup.com/t/86aba7n72",
-  "doneAt": 1781125715437
  }
 ]
