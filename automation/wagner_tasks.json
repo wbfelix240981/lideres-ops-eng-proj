@@ -522,16 +522,6 @@
   "doneAt": 1782240074492
  },
  {
-  "id": "86ahar860",
-  "name": "Criação do relatório de fechamento tatico",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahar860",
-  "doneAt": 1781722897592
- },
- {
   "id": "86ahar7zw",
   "name": "Processo da area",
   "status": "bloqueada",

@@ -2,7 +2,7 @@
  {
   "id": "17ttbum4c9b",
   "name": "Levantar quem está no baremetal Oracle",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [
    "Gustavo Camargo"
   ],
@@ -22,7 +22,7 @@
  {
   "id": "17ttbum333u",
   "name": "Ações de recuperação do modulo de memória do Linux13",
-  "status": "aberto",
+  "status": "em andamento",
   "assignees": [
    "Gustavo Camargo"
   ],
@@ -107,7 +107,7 @@
  {
   "id": "86ak2tamx",
   "name": "Inventário NetBox para Observabilidade",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Gustavo Camargo",
    "Leonardo Gomes Jorge Gonçalez",
