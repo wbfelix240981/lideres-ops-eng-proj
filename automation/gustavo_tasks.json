@@ -1,5 +1,16 @@
 [
  {
+  "id": "17ttbum89x3",
+  "name": "Roadmap: live migration de máquinas grandes",
+  "status": "aberto",
+  "assignees": [
+   "Bruno Queiroz",
+   "Gustavo Camargo",
+   "Leonardo Gomes Jorge Gonçalez"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum89x3"
+ },
+ {
   "id": "17ttbum4c9b",
   "name": "Levantar quem está no baremetal Oracle",
   "status": "concluído",

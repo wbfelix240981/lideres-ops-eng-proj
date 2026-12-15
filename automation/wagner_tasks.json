@@ -164,10 +164,11 @@
  {
   "id": "17ttbum0kkz",
   "name": "Sanitização da Plataforma Cloud 2.0 - BMC-Hyundai",
-  "status": "em andamento",
+  "status": "fechado",
   "assignees": [],
   "due": 1796194800000,
-  "url": "https://app.clickup.com/t/17ttbum0kkz"
+  "url": "https://app.clickup.com/t/17ttbum0kkz",
+  "doneAt": 1797346000492
  },
  {
   "id": "86akruj2p",
