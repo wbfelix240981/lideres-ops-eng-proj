@@ -8,7 +8,8 @@
    "Gustavo Camargo",
    "Leonardo Gomes Jorge Gonçalez"
   ],
-  "url": "https://app.clickup.com/t/17ttbum89x3"
+  "url": "https://app.clickup.com/t/17ttbum89x3",
+  "due": 1803884400000
  },
  {
   "id": "17ttbum4c9b",
@@ -451,5 +452,23 @@
   "due": 1757660400000,
   "url": "https://app.clickup.com/t/86abh3g55",
   "doneAt": 1789584476707
+ },
+ {
+  "id": "17ttbum8kth",
+  "name": "Cancelamento Link dados Gimba Ipiranga",
+  "status": "em andamento",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8kth"
+ },
+ {
+  "id": "17ttbum8ktf",
+  "name": "Canelamento do Link GIMBA Barueri",
+  "status": "em andamento",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8ktf"
  }
 ]

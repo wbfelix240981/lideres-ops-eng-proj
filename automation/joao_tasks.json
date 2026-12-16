@@ -11,7 +11,7 @@
  {
   "id": "17ttbum2vpm",
   "name": "Responder questionário de avaliação de seg. - Claro",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [
    "Renan Polo"
   ],
@@ -20,7 +20,7 @@
  {
   "id": "17ttbum2md6",
   "name": "Vunerabilidade no sistema.binario.net",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [
    "Renan Polo"
   ],
@@ -66,7 +66,7 @@
  },
  {
   "id": "86ah448qe",
-  "name": "Firewall e EDR - Net e Cloud",
+  "name": "Firewall  - Net e Cloud",
   "status": "em andamento",
   "assignees": [
    "Renan Polo"
@@ -77,9 +77,23 @@
   "id": "86ah43yu3",
   "name": "Adequação a LGPD",
   "status": "em andamento",
+  "assignees": [],
+  "url": "https://app.clickup.com/t/86ah43yu3"
+ },
+ {
+  "id": "17ttbum08fu",
+  "name": "Dia 1 ao 20",
+  "status": "concluído",
   "assignees": [
    "Renan Polo"
   ],
-  "url": "https://app.clickup.com/t/86ah43yu3"
+  "url": "https://app.clickup.com/t/17ttbum08fu"
+ },
+ {
+  "id": "86abxqju8",
+  "name": "Políticas",
+  "status": "impedimento",
+  "assignees": [],
+  "url": "https://app.clickup.com/t/86abxqju8"
  }
 ]

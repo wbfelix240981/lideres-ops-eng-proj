@@ -453,5 +453,14 @@
   ],
   "due": 1759215600000,
   "url": "https://app.clickup.com/t/86aba7nnn"
+ },
+ {
+  "id": "17ttbum8m3x",
+  "name": "Telefonica | Gestão de Riscos em Terceiros",
+  "status": "aberto",
+  "assignees": [
+   "Bruno Queiroz"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8m3x"
  }
 ]
