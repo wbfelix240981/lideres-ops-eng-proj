@@ -1,20 +1,39 @@
 [
  {
+  "id": "17ttbum8kth",
+  "name": "Cancelamento Link dados Gimba Ipiranga",
+  "status": "em andamento",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "due": 1798009200000,
+  "url": "https://app.clickup.com/t/17ttbum8kth"
+ },
+ {
+  "id": "17ttbum8ktf",
+  "name": "Canelamento do Link GIMBA Barueri",
+  "status": "em andamento",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8ktf"
+ },
+ {
   "id": "17ttbum89x3",
   "name": "Roadmap: live migration de máquinas grandes",
   "status": "aberto",
   "assignees": [
-   "Bruno Queiroz",
+   "Leonardo Gomes Jorge Gonçalez",
    "Gustavo Camargo",
-   "Leonardo Gomes Jorge Gonçalez"
+   "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum89x3",
-  "due": 1803884400000
+  "due": 1803884400000,
+  "url": "https://app.clickup.com/t/17ttbum89x3"
  },
  {
   "id": "17ttbum4c9b",
   "name": "Levantar quem está no baremetal Oracle",
-  "status": "concluído",
+  "status": "em andamento",
   "assignees": [
    "Gustavo Camargo"
   ],
@@ -24,12 +43,13 @@
  {
   "id": "17ttbum335y",
   "name": "Resolver o problema da Pedreira, deixar de ser dedicado",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
   "due": 1795762800000,
-  "url": "https://app.clickup.com/t/17ttbum335y"
+  "url": "https://app.clickup.com/t/17ttbum335y",
+  "doneAt": 1797448077949
  },
  {
   "id": "17ttbum333u",
@@ -44,12 +64,13 @@
  {
   "id": "17ttbum332p",
   "name": "Se apresentar para Grupo Raizes",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
   "due": 1795762800000,
-  "url": "https://app.clickup.com/t/17ttbum332p"
+  "url": "https://app.clickup.com/t/17ttbum332p",
+  "doneAt": 1797448065762
  },
  {
   "id": "17ttbum3321",
@@ -119,14 +140,15 @@
  {
   "id": "86ak2tamx",
   "name": "Inventário NetBox para Observabilidade",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo",
    "Leonardo Gomes Jorge Gonçalez",
    "Bruno Queiroz"
   ],
   "due": 1790924400000,
-  "url": "https://app.clickup.com/t/86ak2tamx"
+  "url": "https://app.clickup.com/t/86ak2tamx",
+  "doneAt": 1797448711396
  },
  {
   "id": "86ak251ww",
@@ -255,11 +277,12 @@
  {
   "id": "86aj74vnr",
   "name": "Painel Grafa do CEPH... temos 3 CEPH.... os 3 vc precisa olhar",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
-  "url": "https://app.clickup.com/t/86aj74vnr"
+  "url": "https://app.clickup.com/t/86aj74vnr",
+  "doneAt": 1797448649157
  },
  {
   "id": "86aj74vmu",
@@ -452,24 +475,5 @@
   "due": 1757660400000,
   "url": "https://app.clickup.com/t/86abh3g55",
   "doneAt": 1789584476707
- },
- {
-  "id": "17ttbum8kth",
-  "name": "Cancelamento Link dados Gimba Ipiranga",
-  "status": "em andamento",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/17ttbum8kth",
-  "due": 1798009200000
- },
- {
-  "id": "17ttbum8ktf",
-  "name": "Canelamento do Link GIMBA Barueri",
-  "status": "em andamento",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/17ttbum8ktf"
  }
 ]

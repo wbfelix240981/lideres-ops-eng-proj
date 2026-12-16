@@ -27,6 +27,15 @@
   "url": "https://app.clickup.com/t/17ttbum2md6"
  },
  {
+  "id": "17ttbum08fu",
+  "name": "Dia 1 ao 20",
+  "status": "concluído",
+  "assignees": [
+   "Renan Polo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum08fu"
+ },
+ {
   "id": "17ttbum08fp",
   "name": "Plano 100 dias",
   "status": "em andamento",
@@ -79,15 +88,6 @@
   "status": "em andamento",
   "assignees": [],
   "url": "https://app.clickup.com/t/86ah43yu3"
- },
- {
-  "id": "17ttbum08fu",
-  "name": "Dia 1 ao 20",
-  "status": "concluído",
-  "assignees": [
-   "Renan Polo"
-  ],
-  "url": "https://app.clickup.com/t/17ttbum08fu"
  },
  {
   "id": "86abxqju8",

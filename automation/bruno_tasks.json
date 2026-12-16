@@ -1,8 +1,17 @@
 [
  {
+  "id": "17ttbum8m3x",
+  "name": "Telefonica | Gestão de Riscos em Terceiros",
+  "status": "aberto",
+  "assignees": [
+   "Bruno Queiroz"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8m3x"
+ },
+ {
   "id": "17ttbum6dr0",
   "name": "Doc melhorias/levantamento ISH para migração 3.0",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -11,7 +20,7 @@
  {
   "id": "17ttbum6dqz",
   "name": "Doc GMUD ISH: troca de URL",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -20,7 +29,7 @@
  {
   "id": "17ttbum677u",
   "name": "Apresentar proposta do processo de atualização do Ceph, OpenStack e redes (UnderCloud)",
-  "status": "aberto",
+  "status": "revisando",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -30,7 +39,7 @@
  {
   "id": "17ttbum4qca",
   "name": "Reduzir o ambiente da Cannect",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -39,7 +48,7 @@
  {
   "id": "17ttbum4qc8",
   "name": "Responder a questão da POC da UPX",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -48,7 +57,7 @@
  {
   "id": "17ttbum45jm",
   "name": "Solicitar passagem para presencialidade em 10/12",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -57,7 +66,7 @@
  {
   "id": "17ttbum2vzz",
   "name": "Error ao clicar em Download (Backup Montado) BC-BACKUP",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -66,7 +75,7 @@
  {
   "id": "17ttbum2vzr",
   "name": "Não consigo Restaurar o Volume 2 (D:\\) do Backup Full com Windows Server 22",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -75,7 +84,7 @@
  {
   "id": "17ttbum2gfw",
   "name": "Erro BC-BACKUP - Relatórios - Backup do Ambiente Virtual",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -84,7 +93,7 @@
  {
   "id": "17ttbum18pj",
   "name": "Migração dos sistemas de apoio para a UnderCloud",
-  "status": "aberto",
+  "status": "bloqueada",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -94,7 +103,7 @@
  {
   "id": "17ttbum0m97",
   "name": "Faturamento - Licenças BC-Backup",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -104,7 +113,7 @@
  {
   "id": "17ttbum0azy",
   "name": "Projeto interno de migração de uma banco para fazer o DataLake",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -154,7 +163,7 @@
  {
   "id": "17ttbukxaxv",
   "name": "Relatório de Capacity Plan da ISH para defesa de migração para 3.0",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -164,7 +173,7 @@
  {
   "id": "17ttbukx7eu",
   "name": "Novo relatório de HE do time CSE conforme o meu de Setembro",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -234,7 +243,7 @@
  {
   "id": "86akq3ktj",
   "name": "Atualizar o painel https://claude.ai/code/frame/8e725c17-ffdd-4577-b5fe-3a873ed94ea6#tab=recursos&t=db%2Ck8s%2Clb%2Csnap",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -244,7 +253,7 @@
  {
   "id": "86akq3knv",
   "name": "Atualizar o painel de Capacity https://claude.ai/code/artifact/f040ce27-0a63-4c6a-8533-b9d68fd33e95",
-  "status": "aberto",
+  "status": "concluído",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -363,7 +372,8 @@
   "name": "processo de atualização do certificado. 3 em 3 meses? Pra que? O Tipo de certificado é o correto?",
   "status": "aguardando retorno",
   "assignees": [
-   "Bruno Queiroz"
+   "Bruno Queiroz",
+   "Renan Polo"
   ],
   "due": 1780470000000,
   "url": "https://app.clickup.com/t/86ah9y7by"
@@ -447,20 +457,11 @@
  {
   "id": "86aba7nnn",
   "name": "Mapeamento e documentação do onboarding",
-  "status": "planejamento",
+  "status": "bloqueada",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1759215600000,
   "url": "https://app.clickup.com/t/86aba7nnn"
- },
- {
-  "id": "17ttbum8m3x",
-  "name": "Telefonica | Gestão de Riscos em Terceiros",
-  "status": "aberto",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "url": "https://app.clickup.com/t/17ttbum8m3x"
  }
 ]

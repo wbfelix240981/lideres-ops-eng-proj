@@ -1,55 +1,90 @@
 [
  {
+  "id": "17ttbum8kre",
+  "name": "Sanitização e Exclusão  - QOS 3.0",
+  "status": "aberto",
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8kre"
+ },
+ {
+  "id": "17ttbum8krc",
+  "name": "Sanitização e Exclusão  - CGVINC. INCORPORACOES E VENDAS LTDA",
+  "status": "aberto",
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8krc"
+ },
+ {
+  "id": "17ttbum8kr8",
+  "name": "Sanitização e Exclusão  - PLATLOG",
+  "status": "aberto",
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8kr8"
+ },
+ {
   "id": "17ttbum45we",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Brudden",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
   "due": 1796022000000,
-  "url": "https://app.clickup.com/t/17ttbum45we"
+  "url": "https://app.clickup.com/t/17ttbum45we",
+  "doneAt": 1797447046688
  },
  {
   "id": "17ttbum45wd",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Perboni",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum45wd"
+  "url": "https://app.clickup.com/t/17ttbum45wd",
+  "doneAt": 1797447050692
  },
  {
   "id": "17ttbum45w6",
   "name": "Sanitização e Exclusão de Backups Obsoletos - LEOGAP",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
   "due": 1796022000000,
-  "url": "https://app.clickup.com/t/17ttbum45w6"
+  "url": "https://app.clickup.com/t/17ttbum45w6",
+  "doneAt": 1797447054412
  },
  {
   "id": "17ttbum45w5",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Municio de Jaguarao",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
   "due": 1796022000000,
-  "url": "https://app.clickup.com/t/17ttbum45w5"
+  "url": "https://app.clickup.com/t/17ttbum45w5",
+  "doneAt": 1797447063829
  },
  {
   "id": "17ttbum45w4",
   "name": "Sanitização e Exclusão de Backups Obsoletos - OAB",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
   "due": 1796022000000,
-  "url": "https://app.clickup.com/t/17ttbum45w4"
+  "url": "https://app.clickup.com/t/17ttbum45w4",
+  "doneAt": 1797447077573
  },
  {
   "id": "17ttbum45vz",
   "name": "Sanitização e Exclusão de Backups Obsoletos - Pinus Brasil",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum45vz"
+  "url": "https://app.clickup.com/t/17ttbum45vz",
+  "doneAt": 1797447040517
  },
  {
   "id": "17ttbum45vt",
   "name": "Sanitização e Exclusão  - EMBRATEL (TELMEX)",
   "status": "em andamento",
-  "assignees": [],
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
   "due": 1797404400000,
   "url": "https://app.clickup.com/t/17ttbum45vt"
  },
@@ -57,14 +92,16 @@
   "id": "17ttbum39eh",
   "name": "Migração SAT",
   "status": "em andamento",
-  "assignees": [],
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
   "due": 1814338800000,
   "url": "https://app.clickup.com/t/17ttbum39eh"
  },
  {
   "id": "17ttbum39eg",
   "name": "Migração Magazine Luiza",
-  "status": "em andamento",
+  "status": "bloqueada",
   "assignees": [],
   "due": 1798614000000,
   "url": "https://app.clickup.com/t/17ttbum39eg"
@@ -72,16 +109,19 @@
  {
   "id": "17ttbum39e6",
   "name": "Migração BMC",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [],
   "due": 1795244400000,
-  "url": "https://app.clickup.com/t/17ttbum39e6"
+  "url": "https://app.clickup.com/t/17ttbum39e6",
+  "doneAt": 1797447007619
  },
  {
   "id": "17ttbum39e5",
   "name": "Migração Grupo Raizes",
   "status": "em andamento",
-  "assignees": [],
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
   "due": 1798614000000,
   "url": "https://app.clickup.com/t/17ttbum39e5"
  },
@@ -108,12 +148,13 @@
  {
   "id": "17ttbum19ju",
   "name": "Sanitização de Snapshots Obsoletos da Cloud 2.0 (Outubro)",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Wagner Bento Felix"
   ],
   "due": 1795071600000,
-  "url": "https://app.clickup.com/t/17ttbum19ju"
+  "url": "https://app.clickup.com/t/17ttbum19ju",
+  "doneAt": 1797447002680
  },
  {
   "id": "17ttbum19jt",
@@ -288,12 +329,13 @@
  {
   "id": "86ak851en",
   "name": "Storware planejamento QTSxClientesxdatas",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Wagner Bento Felix"
   ],
   "due": 1796022000000,
-  "url": "https://app.clickup.com/t/86ak851en"
+  "url": "https://app.clickup.com/t/86ak851en",
+  "doneAt": 1797446971843
  },
  {
   "id": "86ak0yjnn",
@@ -551,26 +593,5 @@
   ],
   "url": "https://app.clickup.com/t/86ah462pk",
   "doneAt": 1784128119928
- },
- {
-  "id": "17ttbum8kre",
-  "name": "Sanitização e Exclusão  - QOS",
-  "status": "aberto",
-  "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum8kre"
- },
- {
-  "id": "17ttbum8krc",
-  "name": "Sanitização e Exclusão  - CGVINC. INCORPORACOES E VENDAS LTDA",
-  "status": "aberto",
-  "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum8krc"
- },
- {
-  "id": "17ttbum8kr8",
-  "name": "Sanitização e Exclusão  - PLATLOG",
-  "status": "aberto",
-  "assignees": [],
-  "url": "https://app.clickup.com/t/17ttbum8kr8"
  }
 ]
