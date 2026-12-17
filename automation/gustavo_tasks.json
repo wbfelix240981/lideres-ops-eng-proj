@@ -1,15 +1,5 @@
 [
  {
-  "id": "17ttbum8kth",
-  "name": "Cancelamento Link dados Gimba Ipiranga",
-  "status": "em andamento",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1798009200000,
-  "url": "https://app.clickup.com/t/17ttbum8kth"
- },
- {
   "id": "17ttbum8ktf",
   "name": "Canelamento do Link GIMBA Barueri",
   "status": "em andamento",
@@ -23,9 +13,9 @@
   "name": "Roadmap: live migration de máquinas grandes",
   "status": "aberto",
   "assignees": [
+   "Bruno Queiroz",
    "Leonardo Gomes Jorge Gonçalez",
-   "Gustavo Camargo",
-   "Bruno Queiroz"
+   "Gustavo Camargo"
   ],
   "due": 1803884400000,
   "url": "https://app.clickup.com/t/17ttbum89x3"
@@ -33,12 +23,13 @@
  {
   "id": "17ttbum4c9b",
   "name": "Levantar quem está no baremetal Oracle",
-  "status": "em andamento",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
   "due": 1796367600000,
-  "url": "https://app.clickup.com/t/17ttbum4c9b"
+  "url": "https://app.clickup.com/t/17ttbum4c9b",
+  "doneAt": 1797449889630
  },
  {
   "id": "17ttbum335y",
@@ -75,12 +66,13 @@
  {
   "id": "17ttbum3321",
   "name": "Criar RoadMap do Command Center",
-  "status": "em andamento",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
   "due": 1795158000000,
-  "url": "https://app.clickup.com/t/17ttbum3321"
+  "url": "https://app.clickup.com/t/17ttbum3321",
+  "doneAt": 1797449255807
  },
  {
   "id": "17ttbum32p9",
@@ -174,33 +166,15 @@
   "url": "https://app.clickup.com/t/86ajzxpea"
  },
  {
-  "id": "86ajzm6gy",
-  "name": "AI Command Center V2",
-  "status": "bloqueada",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/86ajzm6gy"
- },
- {
   "id": "86ajr1pud",
   "name": "validação dos teeents ociosos de backup",
-  "status": "em andamento",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
   "due": 1786690800000,
-  "url": "https://app.clickup.com/t/86ajr1pud"
- },
- {
-  "id": "86ajr1pu9",
-  "name": "validação módulos ccv2",
-  "status": "rejeitada",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1787295600000,
-  "url": "https://app.clickup.com/t/86ajr1pu9"
+  "url": "https://app.clickup.com/t/86ajr1pud",
+  "doneAt": 1797449242961
  },
  {
   "id": "86ajr1pu2",
@@ -374,21 +348,13 @@
  {
   "id": "86aj3t2up",
   "name": "Evacuação de Nodes 2.0 para liberar capcidade",
-  "status": "em andamento",
+  "status": "fechado",
   "assignees": [
    "Gustavo Camargo"
   ],
   "due": 1781852400000,
-  "url": "https://app.clickup.com/t/86aj3t2up"
- },
- {
-  "id": "86ahug2mx",
-  "name": "AI Command Center",
-  "status": "bloqueada",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "url": "https://app.clickup.com/t/86ahug2mx"
+  "url": "https://app.clickup.com/t/86aj3t2up",
+  "doneAt": 1797449100793
  },
  {
   "id": "86ahkkxzm",
@@ -403,8 +369,8 @@
  },
  {
   "id": "86ahb06bq",
-  "name": "Anti-virus Gimba",
-  "status": "planejamento",
+  "name": "Anti-virus Gimba / Fipe",
+  "status": "em andamento",
   "assignees": [
    "Gustavo Camargo"
   ],

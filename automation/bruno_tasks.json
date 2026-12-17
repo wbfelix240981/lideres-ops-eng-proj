@@ -2,7 +2,7 @@
  {
   "id": "17ttbum8m3x",
   "name": "Telefonica | Gestão de Riscos em Terceiros",
-  "status": "aberto",
+  "status": "em andamento",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -11,20 +11,22 @@
  {
   "id": "17ttbum6dr0",
   "name": "Doc melhorias/levantamento ISH para migração 3.0",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum6dr0"
+  "url": "https://app.clickup.com/t/17ttbum6dr0",
+  "doneAt": 1797450616053
  },
  {
   "id": "17ttbum6dqz",
   "name": "Doc GMUD ISH: troca de URL",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum6dqz"
+  "url": "https://app.clickup.com/t/17ttbum6dqz",
+  "doneAt": 1797450619563
  },
  {
   "id": "17ttbum677u",
@@ -39,56 +41,62 @@
  {
   "id": "17ttbum4qca",
   "name": "Reduzir o ambiente da Cannect",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum4qca"
+  "url": "https://app.clickup.com/t/17ttbum4qca",
+  "doneAt": 1797450625285
  },
  {
   "id": "17ttbum4qc8",
   "name": "Responder a questão da POC da UPX",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum4qc8"
+  "url": "https://app.clickup.com/t/17ttbum4qc8",
+  "doneAt": 1797450649846
  },
  {
   "id": "17ttbum45jm",
   "name": "Solicitar passagem para presencialidade em 10/12",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum45jm"
+  "url": "https://app.clickup.com/t/17ttbum45jm",
+  "doneAt": 1797450654582
  },
  {
   "id": "17ttbum2vzz",
   "name": "Error ao clicar em Download (Backup Montado) BC-BACKUP",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum2vzz"
+  "url": "https://app.clickup.com/t/17ttbum2vzz",
+  "doneAt": 1797450667643
  },
  {
   "id": "17ttbum2vzr",
   "name": "Não consigo Restaurar o Volume 2 (D:\\) do Backup Full com Windows Server 22",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum2vzr"
+  "url": "https://app.clickup.com/t/17ttbum2vzr",
+  "doneAt": 1797450782912
  },
  {
   "id": "17ttbum2gfw",
   "name": "Erro BC-BACKUP - Relatórios - Backup do Ambiente Virtual",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
-  "url": "https://app.clickup.com/t/17ttbum2gfw"
+  "url": "https://app.clickup.com/t/17ttbum2gfw",
+  "doneAt": 1797451017323
  },
  {
   "id": "17ttbum18pj",
@@ -103,42 +111,46 @@
  {
   "id": "17ttbum0m97",
   "name": "Faturamento - Licenças BC-Backup",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1793775600000,
-  "url": "https://app.clickup.com/t/17ttbum0m97"
+  "url": "https://app.clickup.com/t/17ttbum0m97",
+  "doneAt": 1797451054429
  },
  {
   "id": "17ttbum0azy",
   "name": "Projeto interno de migração de uma banco para fazer o DataLake",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1794553200000,
-  "url": "https://app.clickup.com/t/17ttbum0azy"
+  "url": "https://app.clickup.com/t/17ttbum0azy",
+  "doneAt": 1797451134671
  },
  {
   "id": "17ttbukzj7t",
   "name": "Resposta do email de defesa de novos reciirsos da Cannect",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1793257200000,
-  "url": "https://app.clickup.com/t/17ttbukzj7t"
+  "url": "https://app.clickup.com/t/17ttbukzj7t",
+  "doneAt": 1797451486298
  },
  {
   "id": "17ttbukzj7n",
   "name": "atualização do PHP",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1793948400000,
-  "url": "https://app.clickup.com/t/17ttbukzj7n"
+  "url": "https://app.clickup.com/t/17ttbukzj7n",
+  "doneAt": 1797451437055
  },
  {
   "id": "17ttbukzj7j",
@@ -153,87 +165,95 @@
  {
   "id": "17ttbukxdaa",
   "name": "Enviar do relatório comprobatório da exclusão de clientes, conforme processo. Enviar para área demandante(Contratos)",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1793343600000,
-  "url": "https://app.clickup.com/t/17ttbukxdaa"
+  "url": "https://app.clickup.com/t/17ttbukxdaa",
+  "doneAt": 1797451481212
  },
  {
   "id": "17ttbukxaxv",
   "name": "Relatório de Capacity Plan da ISH para defesa de migração para 3.0",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1794553200000,
-  "url": "https://app.clickup.com/t/17ttbukxaxv"
+  "url": "https://app.clickup.com/t/17ttbukxaxv",
+  "doneAt": 1797451003634
  },
  {
   "id": "17ttbukx7eu",
   "name": "Novo relatório de HE do time CSE conforme o meu de Setembro",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1794034800000,
-  "url": "https://app.clickup.com/t/17ttbukx7eu"
+  "url": "https://app.clickup.com/t/17ttbukx7eu",
+  "doneAt": 1797451102363
  },
  {
   "id": "17ttbukx7et",
   "name": "Liberar Node IPDA para ENG",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1792479600000,
-  "url": "https://app.clickup.com/t/17ttbukx7et"
+  "url": "https://app.clickup.com/t/17ttbukx7et",
+  "doneAt": 1797451490540
  },
  {
   "id": "17ttbukx7ed",
   "name": "Atualizar certificado ardo do Central",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1792393200000,
-  "url": "https://app.clickup.com/t/17ttbukx7ed"
+  "url": "https://app.clickup.com/t/17ttbukx7ed",
+  "doneAt": 1797451495435
  },
  {
   "id": "86akq3x5y",
   "name": "Mudar a visualização do tático - KPI de produtvidade",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1790924400000,
-  "url": "https://app.clickup.com/t/86akq3x5y"
+  "url": "https://app.clickup.com/t/86akq3x5y",
+  "doneAt": 1797451548299
  },
  {
   "id": "86akq3vxy",
   "name": "Acompanhamento do consumo CEPH x Projetado",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1798700400000,
-  "url": "https://app.clickup.com/t/86akq3vxy"
+  "url": "https://app.clickup.com/t/86akq3vxy",
+  "doneAt": 1797451285643
  },
  {
   "id": "86akq3nyd",
   "name": "Subir no GIT binário (ENG)  CC + shield",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1790751600000,
-  "url": "https://app.clickup.com/t/86akq3nyd"
+  "url": "https://app.clickup.com/t/86akq3nyd",
+  "doneAt": 1797451433881
  },
  {
   "id": "86akq3nk0",
   "name": "Treinamento - Openstack (cronograma + aulas gravadas )",
-  "status": "concluído",
+  "status": "em andamento",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -243,22 +263,24 @@
  {
   "id": "86akq3ktj",
   "name": "Atualizar o painel https://claude.ai/code/frame/8e725c17-ffdd-4577-b5fe-3a873ed94ea6#tab=recursos&t=db%2Ck8s%2Clb%2Csnap",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1793948400000,
-  "url": "https://app.clickup.com/t/86akq3ktj"
+  "url": "https://app.clickup.com/t/86akq3ktj",
+  "doneAt": 1797451111268
  },
  {
   "id": "86akq3knv",
   "name": "Atualizar o painel de Capacity https://claude.ai/code/artifact/f040ce27-0a63-4c6a-8533-b9d68fd33e95",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1793948400000,
-  "url": "https://app.clickup.com/t/86akq3knv"
+  "url": "https://app.clickup.com/t/86akq3knv",
+  "doneAt": 1797451117289
  },
  {
   "id": "86akjyw7m",
@@ -318,16 +340,6 @@
   "doneAt": 1793815309442
  },
  {
-  "id": "86aj73kcy",
-  "name": "Refinamento da GImba",
-  "status": "em andamento",
-  "assignees": [
-   "Bruno Queiroz"
-  ],
-  "due": 1785481200000,
-  "url": "https://app.clickup.com/t/86aj73kcy"
- },
- {
   "id": "86aj73kcw",
   "name": "projeto de Observabilidade",
   "status": "fechado",
@@ -360,7 +372,7 @@
  {
   "id": "86ahjxj34",
   "name": "Validação dos PaaS na plataforma ",
-  "status": "concluído",
+  "status": "em andamento",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -414,7 +426,7 @@
  {
   "id": "86ac6u9cp",
   "name": "Plano de documentação para Clientes Gerenciados",
-  "status": "concluído",
+  "status": "em andamento",
   "assignees": [
    "Bruno Queiroz"
   ],
@@ -424,23 +436,25 @@
  {
   "id": "86aba9ak9",
   "name": "Controle de projetos de melhorias e inovações da área",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz"
   ],
   "due": 1759302000000,
-  "url": "https://app.clickup.com/t/86aba9ak9"
+  "url": "https://app.clickup.com/t/86aba9ak9",
+  "doneAt": 1797451148881
  },
  {
   "id": "86aba8mgv",
   "name": "Montar e entender como iremos atuar nos ambiente Cloud PRIVADA",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Bruno Queiroz",
    "Gustavo Camargo"
   ],
   "due": 1759215600000,
-  "url": "https://app.clickup.com/t/86aba8mgv"
+  "url": "https://app.clickup.com/t/86aba8mgv",
+  "doneAt": 1797451234634
  },
  {
   "id": "86aba8k1z",

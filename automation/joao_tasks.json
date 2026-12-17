@@ -1,21 +1,42 @@
 [
  {
-  "id": "17ttbum31p1",
-  "name": "Correções das vulnerabilidades 365",
-  "status": "concluído",
+  "id": "17ttbum8p90",
+  "name": "Evidencias Telefonica",
+  "status": "em andamento",
   "assignees": [
    "Renan Polo"
   ],
-  "url": "https://app.clickup.com/t/17ttbum31p1"
+  "url": "https://app.clickup.com/t/17ttbum8p90"
+ },
+ {
+  "id": "17ttbum8p8t",
+  "name": "Vulenrabilidade Zanshin  aumento de Score",
+  "status": "fechado",
+  "assignees": [
+   "Renan Polo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8p8t",
+  "doneAt": 1797452386136
+ },
+ {
+  "id": "17ttbum31p1",
+  "name": "Correções das vulnerabilidades 365",
+  "status": "fechado",
+  "assignees": [
+   "Renan Polo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum31p1",
+  "doneAt": 1797452353740
  },
  {
   "id": "17ttbum2vpm",
   "name": "Responder questionário de avaliação de seg. - Claro",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Renan Polo"
   ],
-  "url": "https://app.clickup.com/t/17ttbum2vpm"
+  "url": "https://app.clickup.com/t/17ttbum2vpm",
+  "doneAt": 1797452357983
  },
  {
   "id": "17ttbum2md6",
@@ -29,11 +50,12 @@
  {
   "id": "17ttbum08fu",
   "name": "Dia 1 ao 20",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Renan Polo"
   ],
-  "url": "https://app.clickup.com/t/17ttbum08fu"
+  "url": "https://app.clickup.com/t/17ttbum08fu",
+  "doneAt": 1797452397858
  },
  {
   "id": "17ttbum08fp",
@@ -85,7 +107,7 @@
  {
   "id": "86ah43yu3",
   "name": "Adequação a LGPD",
-  "status": "em andamento",
+  "status": "concluído",
   "assignees": [],
   "url": "https://app.clickup.com/t/86ah43yu3"
  },

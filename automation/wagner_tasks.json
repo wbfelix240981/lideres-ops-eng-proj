@@ -1,5 +1,14 @@
 [
  {
+  "id": "17ttbum8nxv",
+  "name": "Trocar hostname do baremetal GIMBA para Neugbauer",
+  "status": "aberto",
+  "assignees": [
+   "Wagner Bento Felix"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8nxv"
+ },
+ {
   "id": "17ttbum8kre",
   "name": "Sanitização e Exclusão  - QOS 3.0",
   "status": "aberto",
@@ -493,6 +502,17 @@
   ],
   "url": "https://app.clickup.com/t/86aj73trc",
   "doneAt": 1784128135170
+ },
+ {
+  "id": "86aj73kcy",
+  "name": "Refinamento da GImba",
+  "status": "em andamento",
+  "assignees": [
+   "Bruno Queiroz",
+   "Wagner Bento Felix"
+  ],
+  "due": 1785481200000,
+  "url": "https://app.clickup.com/t/86aj73kcy"
  },
  {
   "id": "86ahf5dbz",

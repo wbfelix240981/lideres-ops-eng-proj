@@ -1,5 +1,23 @@
 [
  {
+  "id": "17ttbum8nyw",
+  "name": "Criar node dedicado para sql",
+  "status": "aberto",
+  "assignees": [
+   "Leonardo Gomes Jorge Gonçalez"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8nyw"
+ },
+ {
+  "id": "17ttbum8nxm",
+  "name": "TRocar o hostname do barematal da GIMBa para genérico",
+  "status": "aberto",
+  "assignees": [
+   "Bruno Queiroz"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8nxm"
+ },
+ {
   "id": "17ttbum47fn",
   "name": "Definição e Aplicação do controle de acessos - Funcionários",
   "status": "aberto",
