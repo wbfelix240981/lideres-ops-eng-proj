@@ -1,5 +1,14 @@
 [
  {
+  "id": "17ttbum8xrm",
+  "name": "Remover CLaudia URA",
+  "status": "aberto",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbum8xrm"
+ },
+ {
   "id": "17ttbum8ktf",
   "name": "Canelamento do Link GIMBA Barueri",
   "status": "em andamento",
@@ -13,9 +22,9 @@
   "name": "Roadmap: live migration de máquinas grandes",
   "status": "aberto",
   "assignees": [
-   "Bruno Queiroz",
+   "Gustavo Camargo",
    "Leonardo Gomes Jorge Gonçalez",
-   "Gustavo Camargo"
+   "Bruno Queiroz"
   ],
   "due": 1803884400000,
   "url": "https://app.clickup.com/t/17ttbum89x3"

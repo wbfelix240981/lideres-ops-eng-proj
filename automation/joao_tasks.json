@@ -41,11 +41,12 @@
  {
   "id": "17ttbum2md6",
   "name": "Vunerabilidade no sistema.binario.net",
-  "status": "concluído",
+  "status": "fechado",
   "assignees": [
    "Renan Polo"
   ],
-  "url": "https://app.clickup.com/t/17ttbum2md6"
+  "url": "https://app.clickup.com/t/17ttbum2md6",
+  "doneAt": 1797537039291
  },
  {
   "id": "17ttbum08fu",
