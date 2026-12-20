@@ -525,16 +525,6 @@
   "doneAt": 1784128079225
  },
  {
-  "id": "86ahf5dba",
-  "name": "Limpar 2.0",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahf5dba",
-  "doneAt": 1782239952032
- },
- {
   "id": "86ahf5db1",
   "name": "Capacity 3.0",
   "status": "fechado",
@@ -555,16 +545,6 @@
   "doneAt": 1784128305278
  },
  {
-  "id": "86ahd7jn3",
-  "name": "Reunião com cada lider/par para entendeimento da area",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahd7jn3",
-  "doneAt": 1782240066498
- },
- {
   "id": "86ahar8k5",
   "name": "status migração 2>3",
   "status": "fechado",
@@ -573,16 +553,6 @@
   ],
   "url": "https://app.clickup.com/t/86ahar8k5",
   "doneAt": 1784128095240
- },
- {
-  "id": "86ahar8a7",
-  "name": "validação dos modelos no clickup",
-  "status": "fechado",
-  "assignees": [
-   "Wagner Bento Felix"
-  ],
-  "url": "https://app.clickup.com/t/86ahar8a7",
-  "doneAt": 1782240074492
  },
  {
   "id": "86ahar7zw",
