@@ -457,18 +457,6 @@
   "doneAt": 1797451234634
  },
  {
-  "id": "86aba8k1z",
-  "name": "Migração de Object Storage BCOS 2.0 para BCOS 3.0",
-  "status": "fechado",
-  "assignees": [
-   "Bruno Queiroz",
-   "Lucas Federissis de Souza"
-  ],
-  "due": 1764486000000,
-  "url": "https://app.clickup.com/t/86aba8k1z",
-  "doneAt": 1782500494542
- },
- {
   "id": "86aba7nnn",
   "name": "Mapeamento e documentação do onboarding",
   "status": "bloqueada",
