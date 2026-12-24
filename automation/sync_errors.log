@@ -1,24 +1,3 @@
-[2026-12-23T01:59:20.431470+00:00] sync_leader_board(rodney_tasks.json)
-Fetch retornou 0 tarefas, menos do que era esperado a partir das 24 que já existiam. Mantendo dados anteriores intactos para não arriscar perder ou duplicar informação real.
-----------------------------------------------------------------------
-[2026-12-23T05:25:51.716491+00:00] diagnostico_paginacao(901326954601)
-[DIAGNOSTICO] list_id=901326954601 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 66, 'last_page_field': True}] | total_bruto=66 | ids_unicos=66 | duplicados=0
-----------------------------------------------------------------------
-[2026-12-23T05:25:53.223105+00:00] diagnostico_paginacao(901318773612)
-[DIAGNOSTICO] list_id=901318773612 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 80, 'last_page_field': True}] | total_bruto=80 | ids_unicos=80 | duplicados=0
-----------------------------------------------------------------------
-[2026-12-23T05:25:53.621581+00:00] diagnostico_paginacao(901328009767)
-[DIAGNOSTICO] list_id=901328009767 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 32, 'last_page_field': True}] | total_bruto=32 | ids_unicos=32 | duplicados=0
-----------------------------------------------------------------------
-[2026-12-23T05:25:54.091484+00:00] diagnostico_paginacao(901326962545)
-[DIAGNOSTICO] list_id=901326962545 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 13, 'last_page_field': True}] | total_bruto=13 | ids_unicos=13 | duplicados=0
-----------------------------------------------------------------------
-[2026-12-23T05:25:54.659167+00:00] diagnostico_paginacao(901318774255)
-[DIAGNOSTICO] list_id=901318774255 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 77, 'last_page_field': True}] | total_bruto=77 | ids_unicos=77 | duplicados=0
-----------------------------------------------------------------------
-[2026-12-23T05:25:54.825505+00:00] diagnostico_paginacao(901323507381)
-[DIAGNOSTICO] list_id=901323507381 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 0, 'last_page_field': True}] | total_bruto=0 | ids_unicos=0 | duplicados=0
-----------------------------------------------------------------------
 [2026-12-23T05:25:54.826022+00:00] sync_leader_board(rodney_tasks.json)
 Fetch retornou 0 tarefas, menos do que era esperado a partir das 24 que já existiam. Mantendo dados anteriores intactos para não arriscar perder ou duplicar informação real.
 ----------------------------------------------------------------------
@@ -146,5 +125,26 @@ Fetch retornou 0 tarefas, menos do que era esperado a partir das 24 que já exis
 [DIAGNOSTICO] list_id=901323507381 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 0, 'last_page_field': True}] | total_bruto=0 | ids_unicos=0 | duplicados=0
 ----------------------------------------------------------------------
 [2026-12-24T06:59:52.822561+00:00] sync_leader_board(rodney_tasks.json)
+Fetch retornou 0 tarefas, menos do que era esperado a partir das 24 que já existiam. Mantendo dados anteriores intactos para não arriscar perder ou duplicar informação real.
+----------------------------------------------------------------------
+[2026-12-24T16:12:15.918828+00:00] diagnostico_paginacao(901326954601)
+[DIAGNOSTICO] list_id=901326954601 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 66, 'last_page_field': True}] | total_bruto=66 | ids_unicos=66 | duplicados=0
+----------------------------------------------------------------------
+[2026-12-24T16:12:16.410495+00:00] diagnostico_paginacao(901318773612)
+[DIAGNOSTICO] list_id=901318773612 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 80, 'last_page_field': True}] | total_bruto=80 | ids_unicos=80 | duplicados=0
+----------------------------------------------------------------------
+[2026-12-24T16:12:16.764580+00:00] diagnostico_paginacao(901328009767)
+[DIAGNOSTICO] list_id=901328009767 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 32, 'last_page_field': True}] | total_bruto=32 | ids_unicos=32 | duplicados=0
+----------------------------------------------------------------------
+[2026-12-24T16:12:17.082588+00:00] diagnostico_paginacao(901326962545)
+[DIAGNOSTICO] list_id=901326962545 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 13, 'last_page_field': True}] | total_bruto=13 | ids_unicos=13 | duplicados=0
+----------------------------------------------------------------------
+[2026-12-24T16:12:17.700006+00:00] diagnostico_paginacao(901318774255)
+[DIAGNOSTICO] list_id=901318774255 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 77, 'last_page_field': True}] | total_bruto=77 | ids_unicos=77 | duplicados=0
+----------------------------------------------------------------------
+[2026-12-24T16:12:17.920057+00:00] diagnostico_paginacao(901323507381)
+[DIAGNOSTICO] list_id=901323507381 subtasks=false include_closed=true | paginas=[{'page': 0, 'qtd_retornada': 0, 'last_page_field': True}] | total_bruto=0 | ids_unicos=0 | duplicados=0
+----------------------------------------------------------------------
+[2026-12-24T16:12:17.920595+00:00] sync_leader_board(rodney_tasks.json)
 Fetch retornou 0 tarefas, menos do que era esperado a partir das 24 que já existiam. Mantendo dados anteriores intactos para não arriscar perder ou duplicar informação real.
 ----------------------------------------------------------------------
