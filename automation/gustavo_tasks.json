@@ -1,5 +1,14 @@
 [
  {
+  "id": "17ttbumabxb",
+  "name": "Governança (ambientes Corporativos na Cloud",
+  "status": "aberto",
+  "assignees": [
+   "Gustavo Camargo"
+  ],
+  "url": "https://app.clickup.com/t/17ttbumabxb"
+ },
+ {
   "id": "17ttbum8xrm",
   "name": "Remover CLaudia URA",
   "status": "aberto",
@@ -22,9 +31,9 @@
   "name": "Roadmap: live migration de máquinas grandes",
   "status": "aberto",
   "assignees": [
-   "Gustavo Camargo",
+   "Bruno Queiroz",
    "Leonardo Gomes Jorge Gonçalez",
-   "Bruno Queiroz"
+   "Gustavo Camargo"
   ],
   "due": 1803884400000,
   "url": "https://app.clickup.com/t/17ttbum89x3"
@@ -247,17 +256,6 @@
   "due": 1783321200000,
   "url": "https://app.clickup.com/t/86aj74vmu",
   "doneAt": 1784128917981
- },
- {
-  "id": "86aj74vhk",
-  "name": "Liberar os módulos para todos o time e fazerem utilizar:",
-  "status": "fechado",
-  "assignees": [
-   "Gustavo Camargo"
-  ],
-  "due": 1783062000000,
-  "url": "https://app.clickup.com/t/86aj74vhk",
-  "doneAt": 1782935856402
  },
  {
   "id": "86aj74vgy",
